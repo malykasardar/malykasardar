@@ -1,4 +1,9 @@
 # Malyka Sardar | Software Engineer
+### Educational Background
+- Masters of Artificial Intelligence, Design and Development
+- Bachelors of Software Engineering and Applied Sciences
+## 
+
 
 Software engineer with a background in systems programming, backend development, autonomous systems, and applied security. I build things that automate, monitor, and scale ⬆️👆🏼 from ROS-based vehicle stacks to cryptographic security systems to AI-powered workflow agents.
 
@@ -28,7 +33,7 @@ Cryptographic Python module securing end-to-end purchase order workflows in a Fl
 
 Modular ROS-based autonomous vehicle stack deployed across two platforms (e-scooter and e-go-kart). Built real-time LiDAR object detection with hardware-level e-stop authority, GPS navigation with vision-based lane following, and a pluggable vision adapter pattern for hot-swappable models.
 
-### [Elevator Optimization — ML + Monte Carlo Simulation](https://github.com/malykasardar)
+### [Elevator Optimization: ML + Monte Carlo Simulation](https://github.com/malykasardar)
 
 Discrete-event simulation modelling 24 elevators across 16 decks using SimPy. Trained a Random Forest regressor to predict deck-level passenger demand (MAE: 2.07). ML-enhanced controller achieved a statistically significant 9.13% reduction in wait time vs baseline across 100 paired simulations (p<0.0001).
 
